@@ -1,1 +1,1 @@
-[specialization.md](https://github.com/DRAGNLabs/MIRROR-Pipeline/wiki/specialization.md)
+[specialization](https://github.com/DRAGNLabs/MIRROR-Pipeline/wiki/specialization.md)
