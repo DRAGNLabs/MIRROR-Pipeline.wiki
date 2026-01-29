@@ -1,5 +1,5 @@
 Welcome to the MIRROR-Pipeline wiki!
 
-[Specialization](url)
+[Specialization](https://github.com/DRAGNLabs/MIRROR-Pipeline/wiki/Specialization)
 
 [Stack Breakdown](url)
