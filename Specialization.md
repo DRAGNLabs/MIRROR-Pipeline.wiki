@@ -1,1 +1,1 @@
-Placeholder
+[specialization.md](url)
