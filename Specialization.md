@@ -1,1 +1,0 @@
-[specialization](https://github.com/DRAGNLabs/MIRROR-Pipeline/wiki/specialization.md)
